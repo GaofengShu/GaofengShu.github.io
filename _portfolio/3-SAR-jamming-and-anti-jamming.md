@@ -15,3 +15,5 @@ collection: portfolio
 4. **舒高峰**, 刘明月, 李宁\*. [基于改进特征子空间投影的SAR脉冲式直达波干扰抑制方法](https://gaofengshu.github.io/publication/2023-12-07-SAR-PDWI-Suppression-Using-Improved-ESSP)[J]. 电子与信息学报, 2024, 46(4):1382-1390. doi: [10.11999/JEIT230665](http://dx.doi.org/10.11999/JEIT230665).
 
 5. M. Liu, **G. Shu\*** and N. Li, "[SAR pulse radio frequency interference suppression based on modified eigen subspace projection](https://gaofengshu.github.io/publication/2023-07-09-ESSP-Based-RFI-Suppression)," *Proceedings Volume 12815, International Conference on Remote Sensing, Mapping, and Geographic Systems (RSMG 2023)*, Kaifeng, China, 2023, pp. 128151F, doi: [10.1117/12.3010351](https://doi.org/10.1117/12.3010351).
+
+6. W. Fan, P. Xu, X. Hu, **G. Shu** and N. Li, "[Improved S-Transform method in time-frequency domain for SAR RFI mitigation](https://gaofengshu.github.io/publication/2025-10-30-Improved-S-Transform-method-in-time-frequency-domain-for-SAR-RFI-mitigation)," in *Remote Sensing Letters*, vol. 16, no. 12, pp. 1414-1422, 2025. doi: [10.1080/2150704X.2025.2579805](https://doi.org/10.1080/2150704X.2025.2579805).
