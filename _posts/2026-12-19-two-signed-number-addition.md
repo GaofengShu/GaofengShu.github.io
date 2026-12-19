@@ -1,6 +1,6 @@
 ---
 title: '16位有符号数数组平均值的汇编代码'
-date: 2024-02-02
+date: 2026-12-19
 permalink: /posts/2026/12/two-signed-number-addition/
 tags:
   - 汇编与接口
